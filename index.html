@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NewSmart — SEO Audit &amp; Growth Strategy</title>
+<link rel="stylesheet" href="deck.css" />
+<link rel="stylesheet" href="present.css" />
+</head>
+<body>
+
+<!-- Icon sprite (line art, 24 × 24) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.4v.1"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></symbol>
+    <symbol id="i-speed" viewBox="0 0 24 24"><path d="M4 17a8 8 0 1116 0"/><path d="M12 17l4-5"/><path d="M12 6.5v1.2M6.6 9l.9.9M17.4 9l-.9.9"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3l1.9 5.6L18.5 10.5l-5.6 1.9L11 18l-1.9-5.6L3.5 10.5l5.6-1.9z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 15l4-4 3 3 5-7"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M18 14c2.5.4 4 2.4 4 5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 5-5"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.7"/><path d="M3 17l5-5 4 4 3-3 6 6"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v15H6a2 2 0 00-2 2z"/><path d="M4 20a2 2 0 002 2h13v-4M8 8h7"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9.5L4 20z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><path d="M7 17H4V9h16v8h-3"/><path d="M7 14h10v7H7z"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M5 21V4h9v17M14 9h5v12M3 21h18M8 8h2M8 12h2M8 16h2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 13v1.5M15 13v1.5M2 13v3M22 13v3"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2 4.5 2 4.5H5"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></symbol>
+    <symbol id="i-file-x" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12l4 4M14 12l-4 4"/></symbol>
+    <symbol id="i-sitemap" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></symbol>
+    <symbol id="i-x-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.6 10.8c.6.5 1.1 1.2 1.1 2.2h5c0-1 .5-1.7 1.1-2.2A6 6 0 0012 3z"/></symbol>
+    <symbol id="i-win-head" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.1M10 6.5h.1"/></symbol>
+    <symbol id="i-win-body" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 13h10M7 16.5h6"/></symbol>
+    <symbol id="i-merge" viewBox="0 0 24 24"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 009 9"/></symbol>
+    <symbol id="i-redirect" viewBox="0 0 24 24"><path d="M15 14l5-5-5-5"/><path d="M4 20v-7a4 4 0 014-4h12"/></symbol>
+    <symbol id="i-type" viewBox="0 0 24 24"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></symbol>
+    <symbol id="i-align-left" viewBox="0 0 24 24"><path d="M4 6h16M4 10h10M4 14h16M4 18h10"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2"/></symbol>
+    <symbol id="i-h1" viewBox="0 0 24 24"><path d="M4 5v14M12 5v14M4 12h8M17 9l3-2v12"/></symbol>
+    <symbol id="i-h2" viewBox="0 0 24 24"><path d="M4 5v14M12 5v14M4 12h8M16 10.5a2.5 2.5 0 015 0c0 2.3-5 4-5 7.5h5"/></symbol>
+    <symbol id="i-shrink" viewBox="0 0 24 24"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 4H4v4M16 4h4v4M8 20H4v-4M16 20h4v-4"/></symbol>
+    <symbol id="i-file-minus" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 14h5"/></symbol>
+    <symbol id="i-image-alt" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M3 13l5-4 4 3 3-2 6 4M6 20h12"/></symbol>
+    <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></symbol>
+    <symbol id="i-link-off" viewBox="0 0 24 24"><path d="M9 17H7A5 5 0 017 7M15 7h2a5 5 0 014 8"/><path d="M8 12h4M2 2l20 20"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 6.1A9.8 9.8 0 0112 6c6 0 10 6 10 6a17 17 0 01-3.2 3.9M6.6 6.7A17 17 0 002 12s4 7 10 7a9.7 9.7 0 004.4-1"/><path d="M10 10a3 3 0 004 4"/></symbol>
+    <symbol id="i-file-lock" viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 00-1 1v16a1 1 0 001 1h5M14 3l4 4v2M14 3v4h4"/><rect x="14" y="14" width="7" height="6" rx="1"/><path d="M15.5 14v-1.5a2 2 0 014 0V14"/></symbol>
+    <symbol id="i-frame" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18M7 3v18M17 3v18"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></symbol>
+    <symbol id="i-x-card" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8.5 8.5l7 7M15.5 8.5l-7 7"/></symbol>
+  </defs>
+</svg>
+
+<!-- ======================================================================
+     01 · COVER
+     ====================================================================== -->
+<section class="slide cover" id="s01" data-title="Website SEO Audit & Growth Strategy">
+  <div class="body">
+    <div class="s fit">
+      <div class="c" style="flex-direction:row;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px">
+        <img src="assets/logo.png" alt="Unicorn" style="height:24px;width:auto" />
+        <span class="lbl">SEO proposal · December 2026</span>
+      </div>
+    </div>
+    <div class="s" style="grid-template-columns:1fr 1.08fr">
+      <div class="c" style="gap:18px;padding-right:20px">
+        <div class="eb">newsmart.ae · United Arab Emirates</div>
+        <h1 class="h1" style="font-size:58px">Website<br/>SEO Audit<br/><span class="grad">&amp; Growth Strategy.</span></h1>
+        <p class="lead" style="max-width:470px">Strengthening NewSmart's digital presence, search visibility and business lead generation.</p>
+      </div>
+      <div class="c dots flush" style="justify-content:center;align-items:center;padding:0 40px 0 36px;grid-column:span 1">
+        <div style="position:relative;width:100%">
+          <div class="browser">
+            <div class="top"><i></i><i></i><i></i><span>newsmart.ae</span></div>
+            <img src="assets/homepage.png" alt="NewSmart homepage" />
+          </div>
+          <div class="float" style="right:-14px;bottom:-30px"><span class="lbl">Authority score</span><span class="big">15<span class="unit">/100</span></span></div>
+          <div class="float" style="left:-30px;top:-26px"><span class="lbl">Lighthouse · desktop</span><span class="big amber">54<span class="unit">/100</span></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="s fit kwk" style="grid-template-columns:repeat(4,1fr)">
+      <div class="c" style="flex-direction:row;align-items:center;gap:12px;padding-top:16px;padding-bottom:16px"><span class="ib"><svg class="i"><use href="#i-code"/></svg></span><span class="h3" style="font-size:16px">Technical SEO</span></div>
+      <div class="c" style="flex-direction:row;align-items:center;gap:12px;padding-top:16px;padding-bottom:16px"><span class="ib"><svg class="i"><use href="#i-doc"/></svg></span><span class="h3" style="font-size:16px">Content Strategy</span></div>
+      <div class="c" style="flex-direction:row;align-items:center;gap:12px;padding-top:16px;padding-bottom:16px"><span class="ib"><svg class="i"><use href="#i-search"/></svg></span><span class="h3" style="font-size:16px">Search Visibility</span></div>
+      <div class="c" style="flex-direction:row;align-items:center;gap:12px;padding-top:16px;padding-bottom:16px"><span class="ib"><svg class="i"><use href="#i-spark"/></svg></span><span class="h3" style="font-size:16px">AI Search Optimization</span></div>
+    </div>
+    <div class="s fit" style="grid-template-columns:1fr 1fr 2fr">
+      <div class="c" style="padding-top:14px;padding-bottom:14px;gap:4px"><div class="lbl">Website</div><div class="h3" style="font-size:16px">newsmart.ae</div></div>
+      <div class="c" style="padding-top:14px;padding-bottom:14px;gap:4px"><div class="lbl">Audit period</div><div class="h3" style="font-size:16px">6–7 December 2026</div></div>
+      <div class="c" style="padding-top:14px;padding-bottom:14px;gap:4px"><div class="lbl">Data sources</div><div class="h3" style="font-size:16px">Semrush · Screaming Frog · Google PageSpeed Insights · Website analysis</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     02 · EXECUTIVE SUMMARY
+     ====================================================================== -->
+<section class="slide" id="s02" data-title="Executive Summary">
+  <header class="hdr"><div><div class="eb">02 · Overview</div><h2>Executive summary.</h2></div><p>Where NewSmart stands today, and where the opportunity is.</p></header>
+  <div class="body">
+    <div class="s" style="flex:0 0 156px;grid-template-columns:1.7fr 1fr 1fr">
+      <div class="c"><div class="h2" style="font-size:34px;letter-spacing:-0.035em">An established business with <span class="grad">untapped digital potential.</span></div></div>
+      <div class="c mid tint"><div class="huge gtxt">30+</div><div class="sm" style="color:var(--ink-2)">years of industry experience</div></div>
+      <div class="c mid"><div class="huge">2</div><div class="sm" style="color:var(--ink-2)">UAE cities: Dubai &amp; Abu Dhabi</div></div>
+    </div>
+    <div class="s">
+      <div class="c top" style="padding-top:22px">
+        <div class="row" style="display:flex;align-items:center;gap:10px;margin-bottom:4px"><span class="ib green"><svg class="i"><use href="#i-check"/></svg></span><div><div class="eb">Current strengths</div></div></div>
+        <ul class="il lg">
+          <li><span class="ib sm green"><svg class="i"><use href="#i-award"/></svg></span><span class="t">Over 30 years of industry experience</span></li>
+          <li><span class="ib sm green"><svg class="i"><use href="#i-globe"/></svg></span><span class="t">Established international brand partnerships</span></li>
+          <li><span class="ib sm green"><svg class="i"><use href="#i-link"/></svg></span><span class="t">Existing website authority and backlinks</span></li>
+          <li><span class="ib sm green"><svg class="i"><use href="#i-pin"/></svg></span><span class="t">Established presence in Dubai and Abu Dhabi</span></li>
+        </ul>
+      </div>
+      <div class="c top" style="padding-top:22px">
+        <div class="row" style="display:flex;align-items:center;gap:10px;margin-bottom:4px"><span class="ib amber"><svg class="i"><use href="#i-trend"/></svg></span><div><div class="eb amber">Areas for improvement</div></div></div>
+        <ul class="il lg">
+          <li><span class="ib sm amber"><svg class="i"><use href="#i-search"/></svg></span><span class="t">Limited organic search visibility</span></li>
+          <li><span class="ib sm amber"><svg class="i"><use href="#i-speed"/></svg></span><span class="t">Website performance and technical issues</span></li>
+          <li><span class="ib sm amber"><svg class="i"><use href="#i-doc"/></svg></span><span class="t">Underoptimized product and service pages</span></li>
+          <li><span class="ib sm amber"><svg class="i"><use href="#i-spark"/></svg></span><span class="t">Limited visibility across AI search platforms</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="s fit band">
+      <div class="c"><div class="goal"><span class="ib green"><svg class="i"><use href="#i-target"/></svg></span><div><div class="eb" style="margin-bottom:3px">Our objective</div><div class="gt">Turn NewSmart's industry expertise into <em>stronger digital visibility</em> and <em>qualified business enquiries.</em></div></div></div></div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>02</b> / 20</div></footer>
+</section>
+
+<!-- ======================================================================
+     03 · CURRENT SEO PERFORMANCE
+     ====================================================================== -->
+<section class="slide" id="s03" data-title="Current SEO Performance">
+  <header class="hdr"><div><div class="eb">03 · Search performance</div><h2>Current SEO performance.</h2></div><p>Where the website stands in search today, based on Semrush.</p></header>
+  <div class="body">
+    <div class="s fit" style="grid-template-columns:repeat(6,1fr)">
+      <div class="c kpi"><span class="lbl">Authority Score</span><span class="big">15<span class="unit">/100</span></span><div class="bar"><i style="width:15%"></i></div></div>
+      <div class="c kpi"><span class="lbl">Global organic traffic</span><span class="big">453</span><span class="sm">per month</span></div>
+      <div class="c kpi"><span class="lbl">Global organic keywords</span><span class="big">157</span><span class="sm">ranking</span></div>
+      <div class="c kpi"><span class="lbl">Total backlinks</span><span class="big">988</span><span class="sm">links</span></div>
+      <div class="c kpi"><span class="lbl">Referring domains</span><span class="big">347</span><span class="sm">websites</span></div>
+      <div class="c kpi"><span class="lbl">Monthly visits</span><span class="big">835</span><span class="sm">estimated</span></div>
+    </div>
+    <div class="s" style="grid-template-columns:1.6fr 1fr">
+      <div class="c" style="gap:16px;justify-content:center">
+        <div>
+          <div class="lbl" style="margin-bottom:8px">Where an Authority Score of 15 sits</div>
+          <div style="position:relative;height:12px;border-radius:6px;background:linear-gradient(90deg,#d93a2b 0%,#e08a00 30%,#9bd36a 60%,#0a9a52 100%);opacity:0.9"></div>
+          <div style="position:relative;height:30px">
+            <div style="position:absolute;left:15%;top:-17px;width:2px;height:22px;background:var(--ink);border-radius:1px"></div>
+            <div style="position:absolute;left:15%;top:8px;transform:translateX(-50%);font-size:12px;font-weight:700;background:var(--ink);color:#fff;padding:3px 8px;border-radius:5px">15</div>
+            <span class="lbl" style="position:absolute;left:0;top:10px;transform:translateX(0)">0</span>
+            <span class="lbl" style="position:absolute;left:50%;top:10px;transform:translateX(-50%)">50</span>
+            <span class="lbl" style="position:absolute;right:0;top:10px">100</span>
+          </div>
+        </div>
+        <figure class="shot"><img src="assets/backlinks-top.png" alt="Semrush backlink analytics for newsmart.ae" /><figcaption>Semrush · Backlink analytics · newsmart.ae</figcaption></figure>
+      </div>
+      <div class="c" style="gap:0;padding:0">
+        <div style="padding:22px 40px 20px 24px;display:flex;flex-direction:column;gap:9px;flex:1;justify-content:center">
+          <div class="row" style="display:flex;align-items:center;gap:10px"><span class="ib amber"><svg class="i"><use href="#i-alert"/></svg></span><div class="eb amber">Current challenge</div></div>
+          <div class="h3" style="font-size:19px">Existing digital authority has not translated into strong organic visibility.</div>
+        </div>
+        <div style="border-top:1px solid var(--line);padding:20px 40px 22px 24px;display:flex;flex-direction:column;gap:9px;flex:1;justify-content:center;background:var(--accent-soft)">
+          <div class="row" style="display:flex;align-items:center;gap:10px"><span class="ib green"><svg class="i"><use href="#i-check"/></svg></span><div class="eb">Our solution</div></div>
+          <div class="h3" style="font-size:19px">Strengthen technical SEO, keyword targeting, content and website authority.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>03</b> / 20</div></footer>
+</section>
+
+<!-- ======================================================================
+     05 · TECHNICAL SEO AUDIT
+     ====================================================================== -->
+<section class="slide" id="s04" data-title="Technical SEO Audit">
+  <header class="hdr"><div><div class="eb">04 · Technical health</div><h2>Technical SEO audit.</h2></div><p>Overall audit summary from the preliminary crawl.</p></header>
+  <div class="body">
+    <div class="s fit" style="grid-template-columns:268px repeat(4,1fr)">
+      <div class="c" style="flex-direction:row;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px">
+        <div class="donut"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="40" stroke="rgba(0,0,0,0.07)"/><circle cx="50" cy="50" r="40" stroke-dasharray="18.9 251.3" stroke-dashoffset="0.0" stroke="#d93a2b"/><circle cx="50" cy="50" r="40" stroke-dasharray="90.7 251.3" stroke-dashoffset="-20.5" stroke="#e08a00"/><circle cx="50" cy="50" r="40" stroke-dasharray="136.9 251.3" stroke-dashoffset="-112.8" stroke="#2f6df6"/></svg><div class="num">49<small>types</small></div></div>
+        <div class="legend"><span class="lbl" style="margin-bottom:2px">Issue mix</span><span><span class="dot" style="background:var(--red)"></span>Errors</span><span><span class="dot" style="background:var(--amber)"></span>Warnings</span><span><span class="dot" style="background:var(--blue)"></span>Opportunities</span></div>
+      </div>
+      <div class="c kpi"><div class="kh"><span class="ib sm ink"><svg class="i"><use href="#i-globe"/></svg></span><span class="lbl">URLs crawled</span></div><span class="big" style="font-size:50px">496</span></div>
+      <div class="c kpi"><div class="kh"><span class="ib sm red"><svg class="i"><use href="#i-x-circle"/></svg></span><span class="lbl">Error types</span></div><span class="big red" style="font-size:50px">4</span></div>
+      <div class="c kpi"><div class="kh"><span class="ib sm amber"><svg class="i"><use href="#i-alert"/></svg></span><span class="lbl">Warning types</span></div><span class="big amber" style="font-size:50px">18</span></div>
+      <div class="c kpi"><div class="kh"><span class="ib sm blue"><svg class="i"><use href="#i-bulb"/></svg></span><span class="lbl">Opportunities</span></div><span class="big" style="font-size:50px;color:var(--blue)">27</span></div>
+    </div>
+    <div class="s" style="grid-template-columns:1.95fr 1fr">
+      <div class="c top" style="padding-top:18px">
+        <table class="tbl iss roomy">
+          <thead><tr><th style="width:36%">Issues identified</th><th style="width:25%">URLs affected</th><th>Our solution</th></tr></thead>
+          <tbody>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-win-head"/></svg></span>Missing HTML head tags</span></td><td><div class="ub"><b>7</b><div class="tr"><i style="width:100%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Correct HTML structure</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-win-body"/></svg></span>Missing HTML body tags</span></td><td><div class="ub"><b>7</b><div class="tr"><i style="width:100%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Fix HTML validation</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-link"/></svg></span>Missing canonical tags</span></td><td><div class="ub"><b>4</b><div class="tr"><i style="width:57%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Implement canonical URLs</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-file-x"/></svg></span>Soft 404 pages</span></td><td><div class="ub"><b>1</b><div class="tr"><i style="width:14%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Correct page responses</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-redirect"/></svg></span>Internal redirections</span></td><td><div class="ub"><b>7</b><div class="tr"><i style="width:100%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Optimize internal URLs</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-merge"/></svg></span>Canonicalised URLs</span></td><td><div class="ub"><b>5</b><div class="tr"><i style="width:71%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Verify canonical configuration</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="c top" style="padding-top:18px;gap:6px">
+        <div class="eb">Existing strengths</div>
+        <ul class="il lg">
+          <li><span class="ib sm green"><svg class="i"><use href="#i-check"/></svg></span><span class="t">Robots.txt availability reported</span></li>
+          <li><span class="ib sm green"><svg class="i"><use href="#i-sitemap"/></svg></span><span class="t">Sitemap availability reported</span></li>
+          <li><span class="ib sm green"><svg class="i"><use href="#i-lock"/></svg></span><span class="t">HTTPS-enabled website</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="s fit band">
+      <div class="c"><div class="goal"><span class="ib green"><svg class="i"><use href="#i-target"/></svg></span><div><div class="eb" style="margin-bottom:3px">Goal</div><div class="gt">Improve website <em>crawlability</em> and <em>search engine accessibility.</em></div></div></div></div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>04</b> / 20</div></footer>
+</section>
+
+<section class="slide" id="s05" data-title="On-Page SEO Audit">
+  <header class="hdr"><div><div class="eb">05 · On-page</div><h2>On-page SEO audit.</h2></div><p>Page-level gaps that hold back search relevance.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:1fr 330px">
+      <div class="c top" style="padding-top:16px">
+        <table class="tbl iss">
+          <thead><tr><th style="width:34%">Issues identified</th><th style="width:26%">URLs affected</th><th>Our solution</th></tr></thead>
+          <tbody>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-type"/></svg></span>Missing page titles</span></td><td><div class="ub"><b>24</b><div class="tr"><i style="width:15%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Create optimized titles</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-align-left"/></svg></span>Missing meta descriptions</span></td><td><div class="ub"><b>73</b><div class="tr"><i style="width:45%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Write unique descriptions</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-copy"/></svg></span>Duplicate page titles</span></td><td><div class="ub"><b>21</b><div class="tr"><i style="width:13%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Remove unnecessary duplication</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-copy"/></svg></span>Duplicate meta descriptions</span></td><td><div class="ub"><b>15</b><div class="tr"><i style="width:9%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Create page-specific descriptions</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-h1"/></svg></span>Duplicate H1 headings</span></td><td><div class="ub"><b>164</b><div class="tr"><i style="width:100%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Optimize primary headings</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-layers"/></svg></span>Multiple H1 headings</span></td><td><div class="ub"><b>23</b><div class="tr"><i style="width:14%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Review heading structure</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-h2"/></svg></span>Missing H2 headings</span></td><td><div class="ub"><b>30</b><div class="tr"><i style="width:18%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Add relevant subheadings</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-h2"/></svg></span>Duplicate H2 headings</span></td><td><div class="ub"><b>83</b><div class="tr"><i style="width:51%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Improve content structure</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-shrink"/></svg></span>Short page titles</span></td><td><div class="ub"><b>66</b><div class="tr"><i style="width:40%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Improve keyword relevance</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-expand"/></svg></span>Long page titles</span></td><td><div class="ub"><b>19</b><div class="tr"><i style="width:12%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Optimize title length</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="c top" style="padding-top:18px;gap:2px;background:linear-gradient(180deg,rgba(224,138,0,0.05),transparent 70%)">
+        <div class="eb amber">Largest on-page gaps</div>
+        <div class="sm" style="margin-bottom:4px">Share of the 496 crawled URLs</div>
+        <div class="gaps">
+          <div class="gap"><div class="ring md amber"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"/><circle class="val" cx="50" cy="50" r="44" stroke-dasharray="91.4 276.5"/></svg><div class="num">33%</div></div><div><div class="t">Duplicate H1 headings</div><div class="s">164 URLs affected</div></div></div>
+          <div class="gap"><div class="ring md amber"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"/><circle class="val" cx="50" cy="50" r="44" stroke-dasharray="46.3 276.5"/></svg><div class="num">17%</div></div><div><div class="t">Duplicate H2 headings</div><div class="s">83 URLs affected</div></div></div>
+          <div class="gap"><div class="ring md amber"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"/><circle class="val" cx="50" cy="50" r="44" stroke-dasharray="40.7 276.5"/></svg><div class="num">15%</div></div><div><div class="t">Missing meta descriptions</div><div class="s">73 URLs affected</div></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="s fit band">
+      <div class="c"><div class="goal"><span class="ib green"><svg class="i"><use href="#i-target"/></svg></span><div><div class="eb" style="margin-bottom:3px">Goal</div><div class="gt">Improve <em>individual page visibility</em> and search relevance.</div></div></div></div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>05</b> / 20</div></footer>
+</section>
+
+<section class="slide" id="s06" data-title="Content, Images & Internal Linking">
+  <header class="hdr" style="grid-template-columns:1.9fr 1fr"><div><div class="eb">06 · Content &amp; linking</div><h2>Content, images &amp; internal linking.</h2></div><p>Content depth, image weight and link health.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:1fr 330px">
+      <div class="c top" style="padding-top:16px">
+        <table class="tbl iss">
+          <thead><tr><th style="width:36%">Issues identified</th><th style="width:25%">URLs affected</th><th>Our solution</th></tr></thead>
+          <tbody>
+            <tr class="grp"><td colspan="3"><div class="gh"><svg class="i"><use href="#i-doc"/></svg>Content<span class="n">2 issues</span></div></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-file-minus"/></svg></span>Low-content pages</span></td><td><div class="ub"><b>119</b><div class="tr"><i style="width:96%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Improve content depth</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-book"/></svg></span>Difficult content readability</span></td><td><div class="ub"><b>9</b><div class="tr"><i style="width:7%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Simplify content</span></td></tr>
+            <tr class="grp"><td colspan="3"><div class="gh"><svg class="i"><use href="#i-image"/></svg>Images<span class="n">3 issues</span></div></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-image"/></svg></span>Large images</span></td><td><div class="ub"><b>120</b><div class="tr"><i style="width:97%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Compress and optimize images</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-image-alt"/></svg></span>Missing image ALT text</span></td><td><div class="ub"><b>66</b><div class="tr"><i style="width:53%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Add descriptive ALT text</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-ruler"/></svg></span>Missing image dimensions</span></td><td><div class="ub"><b>9</b><div class="tr"><i style="width:7%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Improve layout stability</span></td></tr>
+            <tr class="grp"><td colspan="3"><div class="gh"><svg class="i"><use href="#i-link"/></svg>Internal linking<span class="n">3 issues</span></div></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-link-off"/></svg></span>Links without anchor text</span></td><td><div class="ub"><b>124</b><div class="tr"><i style="width:100%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Implement meaningful link labels</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-link"/></svg></span>Non-descriptive anchor text</span></td><td><div class="ub"><b>33</b><div class="tr"><i style="width:27%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Improve internal link context</span></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-sitemap"/></svg></span>Pages without internal outlinks</span></td><td><div class="ub"><b>7</b><div class="tr"><i style="width:6%"></i></div></div></td><td><span class="sol"><svg class="i"><use href="#i-check"/></svg>Strengthen internal linking</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="c top" style="padding-top:18px;gap:2px;background:linear-gradient(180deg,rgba(224,138,0,0.05),transparent 70%)">
+        <div class="eb amber">Largest content gaps</div>
+        <div class="sm" style="margin-bottom:4px">Share of the 496 crawled URLs</div>
+        <div class="gaps">
+          <div class="gap"><div class="ring md amber"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"/><circle class="val" cx="50" cy="50" r="44" stroke-dasharray="69.1 276.5"/></svg><div class="num">25%</div></div><div><div class="t">Links without anchor text</div><div class="s">124 URLs affected</div></div></div>
+          <div class="gap"><div class="ring md amber"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"/><circle class="val" cx="50" cy="50" r="44" stroke-dasharray="66.9 276.5"/></svg><div class="num">24%</div></div><div><div class="t">Large images</div><div class="s">120 URLs affected</div></div></div>
+          <div class="gap"><div class="ring md amber"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"/><circle class="val" cx="50" cy="50" r="44" stroke-dasharray="66.3 276.5"/></svg><div class="num">24%</div></div><div><div class="t">Low-content pages</div><div class="s">119 URLs affected</div></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="s fit band">
+      <div class="c"><div class="goal"><span class="ib green"><svg class="i"><use href="#i-target"/></svg></span><div><div class="eb" style="margin-bottom:3px">Goal</div><div class="gt">Improve <em>content quality, user experience</em> and website performance.</div></div></div></div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>06</b> / 20</div></footer>
+</section>
+
+<section class="slide" id="s07" data-title="Security & Social Optimization">
+  <header class="hdr"><div><div class="eb">07 · Security &amp; social</div><h2>Security &amp; social optimization.</h2></div><p>Protection headers and social-sharing metadata.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:1.75fr 1fr">
+      <div class="c top" style="padding-top:16px">
+        <table class="tbl iss mid">
+          <thead><tr><th style="width:42%">Issues identified</th><th>URLs affected · share of crawl</th></tr></thead>
+          <tbody>
+            <tr class="grp"><td colspan="2"><div class="gh"><svg class="i"><use href="#i-shield"/></svg>Security<span class="n">6 issues</span></div></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-lock"/></svg></span>Missing HSTS header</span></td><td><div class="ub"><b>480</b><div class="tr"><i style="width:97%"></i></div><em>97%</em></div></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-eye-off"/></svg></span>Missing secure Referrer-Policy</span></td><td><div class="ub"><b>480</b><div class="tr"><i style="width:97%"></i></div><em>97%</em></div></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-file-lock"/></svg></span>Missing X-Content-Type-Options</span></td><td><div class="ub"><b>480</b><div class="tr"><i style="width:97%"></i></div><em>97%</em></div></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-shield"/></svg></span>Missing Content Security Policy</span></td><td><div class="ub"><b>198</b><div class="tr"><i style="width:40%"></i></div><em>40%</em></div></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-frame"/></svg></span>Missing X-Frame-Options</span></td><td><div class="ub"><b>193</b><div class="tr"><i style="width:39%"></i></div><em>39%</em></div></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-external"/></svg></span>Unsafe cross-origin links</span></td><td><div class="ub"><b>186</b><div class="tr"><i style="width:38%"></i></div><em>38%</em></div></td></tr>
+            <tr class="grp"><td colspan="2"><div class="gh"><svg class="i"><use href="#i-share"/></svg>Social sharing<span class="n">2 issues</span></div></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-share"/></svg></span>Missing Open Graph tags</span></td><td><div class="ub"><b>181</b><div class="tr"><i style="width:36%"></i></div><em>36%</em></div></td></tr>
+            <tr><td><span class="who"><span class="ib sm ink"><svg class="i"><use href="#i-x-card"/></svg></span>Missing X Cards</span></td><td><div class="ub"><b>181</b><div class="tr"><i style="width:36%"></i></div><em>36%</em></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="c top" style="padding-top:18px;gap:12px">
+        <div style="display:flex;align-items:center;gap:16px;padding:12px 14px;border:1px solid rgba(217,58,43,0.25);background:var(--red-soft);border-radius:12px">
+          <div class="ring md red"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"/><circle class="val" cx="50" cy="50" r="44" stroke-dasharray="267.6 276.5"/></svg><div class="num">97%</div></div>
+          <div class="p" style="font-size:14px;line-height:1.38;color:var(--ink)"><b>480 of 496</b> URLs each lack HSTS, a secure Referrer-Policy and X-Content-Type-Options.</div>
+        </div>
+        <div class="eb">How we improve</div>
+        <ul class="il">
+          <li style="padding:9px 0"><span class="ib sm green"><svg class="i"><use href="#i-shield"/></svg></span><span class="t" style="font-size:14.5px">Strengthen website security configuration</span></li>
+          <li style="padding:9px 0"><span class="ib sm green"><svg class="i"><use href="#i-external"/></svg></span><span class="t" style="font-size:14.5px">Review and secure external links</span></li>
+          <li style="padding:9px 0"><span class="ib sm green"><svg class="i"><use href="#i-share"/></svg></span><span class="t" style="font-size:14.5px">Implement social sharing metadata</span></li>
+          <li style="padding:9px 0"><span class="ib sm green"><svg class="i"><use href="#i-award"/></svg></span><span class="t" style="font-size:14.5px">Improve brand presentation across social platforms</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="s fit band">
+      <div class="c"><div class="goal"><span class="ib green"><svg class="i"><use href="#i-shield"/></svg></span><div><div class="eb" style="margin-bottom:3px">Goal</div><div class="gt">Improve <em>website security</em> and <em>digital brand presentation.</em></div></div></div></div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>07</b> / 20</div></footer>
+</section>
+
+<!-- ======================================================================
+     06 · WEBSITE SPEED & PERFORMANCE
+     ====================================================================== -->
+<section class="slide" id="s08" data-title="Website Speed & Performance">
+  <header class="hdr"><div><div class="eb">08 · Speed &amp; Core Web Vitals</div><h2>Speed &amp; performance.</h2></div><p>Google PageSpeed Insights results for newsmart.ae.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:1.3fr 1fr;flex:0 0 262px">
+      <div class="c" style="gap:14px">
+        <div class="eb">Google Lighthouse · Desktop results</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><div class="ring amber"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"/><circle class="val" cx="50" cy="50" r="44" stroke-dasharray="149.3 276.5"/></svg><div class="num">54</div></div><span class="lbl" style="text-align:center">Performance</span></div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><div class="ring"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"/><circle class="val" cx="50" cy="50" r="44" stroke-dasharray="276.5 276.5"/></svg><div class="num">100</div></div><span class="lbl" style="text-align:center">Accessibility</span></div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><div class="ring"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"/><circle class="val" cx="50" cy="50" r="44" stroke-dasharray="276.5 276.5"/></svg><div class="num">100</div></div><span class="lbl" style="text-align:center">Best Practices</span></div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><div class="ring"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"/><circle class="val" cx="50" cy="50" r="44" stroke-dasharray="254.3 276.5"/></svg><div class="num">92</div></div><span class="lbl" style="text-align:center">SEO</span></div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <div style="border:1px solid rgba(217,58,43,0.28);background:var(--red-soft);border-radius:9px;padding:9px 12px;display:flex;align-items:center;justify-content:space-between"><span class="lbl" style="color:var(--ink-2)">Mobile Core Web Vitals</span><span class="tag red">Failed</span></div>
+          <div style="border:1px solid rgba(217,58,43,0.28);background:var(--red-soft);border-radius:9px;padding:9px 12px;display:flex;align-items:center;justify-content:space-between"><span class="lbl" style="color:var(--ink-2)">Desktop Core Web Vitals</span><span class="tag red">Failed</span></div>
+        </div>
+      </div>
+      <div class="c top" style="padding-top:20px">
+        <table class="tbl">
+          <thead><tr><th style="width:36%">Metric</th><th>Mobile</th><th>Desktop</th><th>Target</th></tr></thead>
+          <tbody>
+            <tr><td>Main content loading</td><td><b class="amber" style="font-size:19px">3.0s</b></td><td><b class="grad" style="font-size:19px">2.2s</b></td><td><span class="tag green">≤ 2.5s</span></td></tr>
+            <tr><td>Layout stability</td><td><b class="amber" style="font-size:19px">0.16</b></td><td><b class="red" style="font-size:19px">0.46</b></td><td><span class="tag green">≤ 0.10</span></td></tr>
+            <tr><td>Server response</td><td><b class="amber" style="font-size:19px">1.4s</b></td><td><b class="amber" style="font-size:19px">0.8s</b></td><td><span class="tag green">≤ 0.8s</span></td></tr>
+          </tbody>
+        </table>
+        <div style="display:flex;gap:16px;margin-top:6px"><span class="sm"><span class="dot" style="background:var(--accent)"></span>Good</span><span class="sm"><span class="dot" style="background:var(--amber)"></span>Needs improvement</span><span class="sm"><span class="dot" style="background:var(--red)"></span>Poor</span></div>
+      </div>
+    </div>
+    <div class="s" style="grid-template-columns:1.3fr 1fr">
+      <div class="c" style="justify-content:center">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start">
+          <figure class="shot"><img src="assets/cwv-mobile.png" alt="PageSpeed Insights mobile Core Web Vitals, failed" /><figcaption>PageSpeed · Mobile</figcaption></figure>
+          <figure class="shot"><img src="assets/cwv-desktop.png" alt="PageSpeed Insights desktop Core Web Vitals, failed" /><figcaption>PageSpeed · Desktop</figcaption></figure>
+        </div>
+      </div>
+      <div class="c top" style="padding-top:18px;gap:12px">
+        <div class="eb">How we improve</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px 18px">
+          <div style="display:flex;gap:10px;align-items:flex-start"><span class="ib sm"><svg class="i"><use href="#i-image"/></svg></span><span class="p" style="font-size:14px;line-height:1.35;color:var(--ink)">Optimize images, scripts and stylesheets</span></div>
+          <div style="display:flex;gap:10px;align-items:flex-start"><span class="ib sm"><svg class="i"><use href="#i-zap"/></svg></span><span class="p" style="font-size:14px;line-height:1.35;color:var(--ink)">Improve caching and server performance</span></div>
+          <div style="display:flex;gap:10px;align-items:flex-start"><span class="ib sm"><svg class="i"><use href="#i-layers"/></svg></span><span class="p" style="font-size:14px;line-height:1.35;color:var(--ink)">Eliminate unexpected layout shifts</span></div>
+          <div style="display:flex;gap:10px;align-items:flex-start"><span class="ib sm"><svg class="i"><use href="#i-flag"/></svg></span><span class="p" style="font-size:14px;line-height:1.35;color:var(--ink)">Prioritize critical content loading</span></div>
+        </div>
+        <div style="margin-top:auto;border:1px solid rgba(10,154,82,0.28);background:var(--accent-soft);border-radius:10px;padding:11px 14px;display:flex;align-items:center;gap:12px"><span class="ib green" style="width:32px;height:32px"><svg class="i"><use href="#i-target"/></svg></span><span style="font-size:15px;font-weight:600;line-height:1.3"><span class="eb" style="display:block;margin-bottom:2px">Target</span>90+ Lighthouse performance score and improved Core Web Vitals.</span></div>
+      </div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>08</b> / 20</div></footer>
+</section>
+
+<!-- ======================================================================
+     07 · ON-PAGE SEO AUDIT
+     ====================================================================== -->
+
+
+<!-- ======================================================================
+     08 · PAGE-BY-PAGE ANALYSIS
+     ====================================================================== -->
+<section class="slide" id="s09" data-title="Website Page-by-Page Analysis">
+  <header class="hdr"><div><div class="eb">09 · Website review</div><h2>Page-by-page analysis.</h2></div><p>Based on the review of NewSmart's existing website.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:1.4fr 1fr">
+      <div class="c top" style="padding-top:18px">
+        <table class="tbl lg">
+          <thead><tr><th style="width:23%">Page</th><th>Improvement required</th></tr></thead>
+          <tbody>
+            <tr><td>Homepage</td><td>Clearer service positioning, stronger CTAs and content hierarchy</td></tr>
+            <tr><td>About Us</td><td>Strengthen company credibility, certifications and expertise</td></tr>
+            <tr><td>Product Pages</td><td>Improve specifications, descriptions and keyword targeting</td></tr>
+            <tr><td>Solutions</td><td>Expand short and repetitive solution descriptions</td></tr>
+            <tr><td>Services</td><td>Separate major services into dedicated landing pages</td></tr>
+            <tr><td>Blog</td><td>Improve topic coverage and publishing consistency</td></tr>
+            <tr><td>Contact Us</td><td>Simplify enquiry flow and improve local SEO</td></tr>
+            <tr><td>Support</td><td>Add searchable FAQs and technical resources</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="c top" style="padding-top:18px;gap:12px;background:linear-gradient(180deg,rgba(217,58,43,0.035),transparent)">
+        <div class="eb red">Specific issues discovered</div>
+        <ul class="il lg">
+          <li style="align-items:flex-start;padding:19px 0"><span class="ib sm red"><svg class="i"><use href="#i-alert"/></svg></span><span class="t" style="font-size:15.5px;font-weight:500">The BenQ RP8604 product page contains an RP8603 heading and URL, creating inconsistent product information.</span></li>
+          <li style="align-items:flex-start;padding:19px 0"><span class="ib sm red"><svg class="i"><use href="#i-alert"/></svg></span><span class="t" style="font-size:15.5px;font-weight:500">Solutions listings contain short, repetitive descriptions.</span></li>
+          <li style="align-items:flex-start;padding:19px 0"><span class="ib sm red"><svg class="i"><use href="#i-alert"/></svg></span><span class="t" style="font-size:15.5px;font-weight:500">Homepage and services page show different engineer counts.</span></li>
+          <li style="align-items:flex-start;padding:19px 0"><span class="ib sm red"><svg class="i"><use href="#i-alert"/></svg></span><span class="t" style="font-size:15.5px;font-weight:500">Homepage statistics display zero values in the retrieved HTML, indicating a potential rendering issue.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="s fit band">
+      <div class="c"><div class="goal"><span class="ib green"><svg class="i"><use href="#i-check"/></svg></span><div><div class="eb" style="margin-bottom:3px">Our solution</div><div class="gt">Improve <em>content accuracy, page structure, search relevance</em> and enquiry opportunities.</div></div></div></div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>09</b> / 20</div></footer>
+</section>
+
+<!-- ======================================================================
+     09 · CONTENT STRATEGY & NEW PAGES
+     ====================================================================== -->
+<section class="slide" id="s10" data-title="Content Optimization Strategy">
+  <header class="hdr"><div><div class="eb">10 · Content</div><h2>Content optimization strategy.</h2></div><p>Improve existing website content to strengthen search visibility and customer engagement.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:0.78fr 1.4fr">
+      <div class="c tint top" style="padding-top:26px;gap:12px">
+        <div class="eb red">Current challenges</div>
+        <div class="huge gtxt">119</div>
+        <div class="sm" style="margin-top:-4px;font-size:14px;color:var(--ink)">URLs flagged for content review</div>
+        <div style="height:1px;background:var(--line);margin:12px 0 6px"></div>
+        <ul class="pts red lg" style="gap:13px">
+          <li>Limited content depth across existing pages.</li>
+          <li>Insufficient keyword optimization.</li>
+          <li>Generic and repetitive content.</li>
+          <li>Limited content targeting business buyers.</li>
+          <li>Opportunities to improve product information.</li>
+        </ul>
+      </div>
+      <div class="c top" style="padding-top:22px;gap:6px">
+        <div class="eb">Existing page optimization</div>
+        <table class="tbl cpt">
+          <thead><tr><th style="width:36%">Page category</th><th>Proposed improvements</th></tr></thead>
+          <tbody>
+            <tr><td class="pc"><span class="pn">01</span><span class="ib sm "><svg class="i"><use href="#i-globe"/></svg></span><span>Homepage</span></td><td class="pd">Improve brand positioning, keywords and content hierarchy</td></tr>
+            <tr><td class="pc"><span class="pn">02</span><span class="ib sm "><svg class="i"><use href="#i-users"/></svg></span><span>About Us</span></td><td class="pd">Highlight expertise, partnerships and credibility</td></tr>
+            <tr><td class="pc"><span class="pn">03</span><span class="ib sm "><svg class="i"><use href="#i-printer"/></svg></span><span>Product Pages</span></td><td class="pd">Improve descriptions, specifications and benefits</td></tr>
+            <tr><td class="pc"><span class="pn">04</span><span class="ib sm "><svg class="i"><use href="#i-layers"/></svg></span><span>Service Pages</span></td><td class="pd">Expand service information and business benefits</td></tr>
+            <tr><td class="pc"><span class="pn">05</span><span class="ib sm "><svg class="i"><use href="#i-bulb"/></svg></span><span>Solution Pages</span></td><td class="pd">Improve solution descriptions and use cases</td></tr>
+            <tr><td class="pc"><span class="pn">06</span><span class="ib sm "><svg class="i"><use href="#i-book"/></svg></span><span>Blog Pages</span></td><td class="pd">Update existing articles and optimize keywords</td></tr>
+            <tr><td class="pc"><span class="pn">07</span><span class="ib sm "><svg class="i"><use href="#i-mail"/></svg></span><span>Contact Page</span></td><td class="pd">Strengthen local SEO and enquiry experience</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>10</b> / 20</div></footer>
+</section>
+
+<section class="slide" id="s11" data-title="Content Improvement Strategy">
+  <header class="hdr"><div><div class="eb">11 · Content</div><h2>Content improvement strategy.</h2></div><p>Eight practical upgrades to get more search value from every existing page.</p></header>
+  <div class="body">
+    <div class="s">
+      <div class="c flush">
+        <div class="t8">
+          <div><span class="t8n">01</span><span class="ib sm green"><svg class="i"><use href="#i-type"/></svg></span><b>Keyword-focused content rewriting</b></div>
+          <div><span class="t8n">02</span><span class="ib sm blue"><svg class="i"><use href="#i-align-left"/></svg></span><b>Improved headings and page structure</b></div>
+          <div><span class="t8n">03</span><span class="ib sm green"><svg class="i"><use href="#i-doc"/></svg></span><b>Detailed product and service descriptions</b></div>
+          <div><span class="t8n">04</span><span class="ib sm blue"><svg class="i"><use href="#i-layers"/></svg></span><b>Product comparison and buying guides</b></div>
+          <div><span class="t8n">05</span><span class="ib sm green"><svg class="i"><use href="#i-award"/></svg></span><b>Customer case studies and testimonials</b></div>
+          <div><span class="t8n">06</span><span class="ib sm blue"><svg class="i"><use href="#i-chat"/></svg></span><b>Relevant FAQs for SEO and AEO</b></div>
+          <div><span class="t8n">07</span><span class="ib sm green"><svg class="i"><use href="#i-link"/></svg></span><b>Stronger internal linking</b></div>
+          <div><span class="t8n">08</span><span class="ib sm blue"><svg class="i"><use href="#i-target"/></svg></span><b>Clear calls to action</b></div>
+        </div>
+      </div>
+    </div>
+    <div class="s fit band"><div class="c"><div class="goal"><span class="ib green"><svg class="i"><use href="#i-target"/></svg></span><div><div class="eb" style="margin-bottom:3px">Goal</div><div class="gt">Maximize the <em>SEO potential of existing website pages</em> before expanding website content.</div></div></div></div></div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>11</b> / 20</div></footer>
+</section>
+
+<!-- ======================================================================
+     10 · BACKLINKS & AUTHORITY
+     ====================================================================== -->
+<section class="slide" id="s12" data-title="Backlinks & Website Authority">
+  <header class="hdr"><div><div class="eb">12 · Off-page</div><h2>Backlinks &amp; authority.</h2></div><p>Who links to NewSmart, and how strong those links are.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:1fr 1.12fr;flex:0 0 352px">
+      <div class="c top" style="padding-top:18px;gap:12px">
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px">
+          <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Total backlinks</span><span class="big" style="font-size:40px">988</span></div>
+          <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Referring domains</span><span class="big" style="font-size:40px">347</span></div>
+          <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Authority Score</span><span class="big" style="font-size:40px">15<span class="unit">/100</span></span></div>
+        </div>
+        <div style="height:1px;background:var(--line);margin:2px 0"></div>
+        <div>
+          <div class="eb" style="margin-bottom:8px">Referring domain quality</div>
+          <div class="split"><span class="a" style="width:87%">Authority Score 0–10 · 302</span><span class="b" style="width:13%">45</span></div>
+          <div class="splitcap"><span><b>87%</b> low authority (0–10)</span><span>Authority above 10 · <b>45</b></span></div>
+        </div>
+        <div>
+          <div class="eb" style="margin-bottom:8px">Backlink attributes</div>
+          <div class="split"><span class="f" style="width:72%">Follow · 712</span><span class="nf" style="width:28%">Nofollow · 276</span></div>
+          <div class="splitcap"><span><b>72%</b> follow links</span><span><b>28%</b> nofollow links</span></div>
+        </div>
+      </div>
+      <div class="c" style="justify-content:center;gap:10px">
+        <figure class="shot" style="max-width:540px;margin:0 auto;width:100%"><img src="assets/ref-authority.png" alt="Referring domains by authority score and link attributes" /><figcaption>Semrush · Referring domains by Authority Score · Link attributes</figcaption></figure>
+        <figure class="shot" style="max-width:540px;margin:0 auto;width:100%"><img src="assets/backlinks-growth.png" alt="Referring domains and backlinks growth during 2026" /><figcaption>Semrush · Referring domains &amp; backlinks, 2026 — rising since September</figcaption></figure>
+      </div>
+    </div>
+    <div class="s" style="grid-template-columns:1fr 1fr 1fr">
+      <div class="c top" style="padding-top:16px;gap:8px">
+        <div class="eb red">Current challenges</div>
+        <ul class="pts red">
+          <li style="font-size:14px">87% of referring domains have low authority scores.</li>
+          <li style="font-size:14px">Most referring domains link to the homepage.</li>
+          <li style="font-size:14px">Limited authority growth despite increasing backlinks.</li>
+        </ul>
+      </div>
+      <div class="c top" style="padding-top:16px;gap:8px">
+        <div class="eb">How we improve</div>
+        <ul class="pts">
+          <li style="font-size:14px">Review backlink quality and relevance.</li>
+          <li style="font-size:14px">Build links through industry and brand partnerships.</li>
+          <li style="font-size:14px">Acquire relevant UAE business citations.</li>
+          <li style="font-size:14px">Strengthen backlinks to product and service pages.</li>
+        </ul>
+      </div>
+      <div class="c tint" style="gap:8px;justify-content:center">
+        <figure class="shot"><img src="assets/top-pages.png" alt="Top linked pages: homepage has 295 referring domains" style="max-height:84px;width:auto;margin:0" /><figcaption>Homepage: 295 of 347 referring domains</figcaption></figure>
+        <div style="font-size:15px;font-weight:600;line-height:1.3"><span class="eb" style="display:block;margin-bottom:2px">Focus</span>Quality and relevance over backlink quantity.</div>
+      </div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>12</b> / 20</div></footer>
+</section>
+
+<!-- ======================================================================
+     11 · KEYWORD GROWTH OPPORTUNITIES
+     ====================================================================== -->
+<section class="slide" id="s13" data-title="Current Keyword Performance">
+  <header class="hdr"><div><div class="eb">13 · Keywords</div><h2>Current keyword performance.</h2></div><p>Understanding NewSmart's existing organic search visibility in the UAE.</p></header>
+  <div class="body">
+    <div class="s fit kwk" style="grid-template-columns:repeat(4,1fr)">
+      <div class="c kpi"><div class="kh"><span class="ib sm green"><svg class="i"><use href="#i-search"/></svg></span><span class="lbl">Ranking keywords</span></div><div class="kv"><span class="big" style="font-size:40px">77</span></div></div>
+      <div class="c kpi"><div class="kh"><span class="ib sm blue"><svg class="i"><use href="#i-trend"/></svg></span><span class="lbl">Monthly organic traffic</span></div><div class="kv"><span class="big" style="font-size:40px">412</span></div></div>
+      <div class="c kpi"><div class="kh"><span class="ib sm green"><svg class="i"><use href="#i-tag"/></svg></span><span class="lbl">Branded traffic</span></div><div class="kv"><span class="big" style="font-size:40px">98</span></div></div>
+      <div class="c kpi"><div class="kh"><span class="ib sm blue"><svg class="i"><use href="#i-globe"/></svg></span><span class="lbl">Non-branded traffic</span></div><div class="kv"><span class="big" style="font-size:40px">314</span></div></div>
+    </div>
+    <div class="s" style="grid-template-columns:1.78fr 1fr">
+      <div class="c tint dots" style="justify-content:center;padding-left:28px;padding-right:22px">
+        <figure class="shot big-shot"><img src="assets/uae-keywords.png" alt="Semrush organic rankings for newsmart.ae: 77 keywords, 412 traffic, 98 branded, 314 non-branded" /></figure>
+      </div>
+      <div class="c top" style="padding-top:20px;gap:8px">
+        <div class="eb">Key findings</div>
+        <ul class="pts" style="gap:8px">
+            <li>Existing visibility for branded search terms.</li>
+            <li>Limited commercial keyword traffic.</li>
+            <li>Opportunities to improve non-branded search visibility.</li>
+            <li>Potential to attract more product and service enquiries.</li>
+        </ul>
+        <div class="eb" style="margin-top:12px">How we improve</div>
+        <ul class="pts" style="gap:8px">
+            <li>Optimize existing ranking keywords.</li>
+            <li>Target relevant commercial keywords.</li>
+            <li>Improve keyword-to-page mapping.</li>
+            <li>Optimize existing website content.</li>
+            <li>Monitor keyword performance monthly.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="s fit band"><div class="c"><div class="goal"><span class="ib green"><svg class="i"><use href="#i-target"/></svg></span><div><div class="eb" style="margin-bottom:3px">Goal</div><div class="gt">Increase visibility <em>beyond branded searches</em> and attract customers actively looking for NewSmart's products and services.</div></div></div></div></div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>13</b> / 20</div></footer>
+</section>
+
+<section class="slide" id="s14" data-title="Keyword Analysis">
+  <header class="hdr"><div><div class="eb">14 · Keywords</div><h2>Keyword analysis.</h2></div><p>Where NewSmart's keyword visibility stands today, in the UAE and worldwide.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:1.15fr 1fr">
+      <div class="c tint kwl" style="gap:26px;justify-content:center">
+        <div class="kpanel">
+          <div class="kph"><span class="ib sm green"><svg class="i"><use href="#i-search"/></svg></span><span class="eb" style="margin:0">Ranking keywords</span></div>
+          <div class="kb"><span class="kl">UAE</span><div class="kt"><i class="g" style="width:49%"></i></div><span class="kn2">77</span></div>
+          <div class="kb"><span class="kl">Worldwide</span><div class="kt"><i class="b" style="width:100%"></i></div><span class="kn2">157</span></div>
+        </div>
+        <div class="kpanel">
+          <div class="kph"><span class="ib sm blue"><svg class="i"><use href="#i-trend"/></svg></span><span class="eb" style="margin:0">Organic traffic <span style="color:var(--muted)">· per month</span></span></div>
+          <div class="kb"><span class="kl">UAE</span><div class="kt"><i class="g" style="width:91%"></i></div><span class="kn2">412</span></div>
+          <div class="kb"><span class="kl">Worldwide</span><div class="kt"><i class="b" style="width:100%"></i></div><span class="kn2">453</span></div>
+        </div>
+      </div>
+      <div class="c" style="justify-content:center;gap:10px">
+        <div class="eb red">Current challenges</div>
+        <ul class="il kwc2">
+          <li><span class="cn">01</span><span class="ib sm red"><svg class="i"><use href="#i-eye-off"/></svg></span><span class="t">Limited keyword visibility in the UAE market.</span></li>
+          <li><span class="cn">02</span><span class="ib sm red"><svg class="i"><use href="#i-search"/></svg></span><span class="t">Untapped commercial keyword opportunities.</span></li>
+          <li><span class="cn">03</span><span class="ib sm red"><svg class="i"><use href="#i-pin"/></svg></span><span class="t">Limited service and location-specific keyword targeting.</span></li>
+          <li><span class="cn">04</span><span class="ib sm red"><svg class="i"><use href="#i-trend"/></svg></span><span class="t">Opportunities to improve existing keyword rankings.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>14</b> / 20</div></footer>
+</section>
+
+<section class="slide" id="s15" data-title="Target Keywords & Growth Plan">
+  <header class="hdr"><div><div class="eb">15 · Keywords</div><h2>Target keywords &amp; growth plan.</h2></div><p>Targeting high-value searches to attract potential customers and generate business enquiries.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:1fr 1.02fr">
+      <div class="c top" style="padding-top:18px;gap:6px">
+        <div class="eb">Proposed target keywords</div>
+        <table class="tbl kwt2">
+          <thead><tr><th style="width:30px">#</th><th>Target keyword</th><th style="text-align:right">Search intent</th></tr></thead>
+          <tbody>
+            <tr><td class="kn">01</td><td class="kk">Managed Print Services Dubai</td><td style="text-align:right"><span class="tag blue">Commercial</span></td></tr>
+            <tr><td class="kn">02</td><td class="kk">SHARP Printer Supplier UAE</td><td style="text-align:right"><span class="tag blue">Commercial</span></td></tr>
+            <tr><td class="kn">03</td><td class="kk">Photocopier Supplier UAE</td><td style="text-align:right"><span class="tag blue">Commercial</span></td></tr>
+            <tr><td class="kn">04</td><td class="kk">Printer Maintenance Dubai</td><td style="text-align:right"><span class="tag green">Transactional</span></td></tr>
+            <tr><td class="kn">05</td><td class="kk">Multifunction Printers UAE</td><td style="text-align:right"><span class="tag blue">Commercial</span></td></tr>
+            <tr><td class="kn">06</td><td class="kk">Interactive Displays UAE</td><td style="text-align:right"><span class="tag blue">Commercial</span></td></tr>
+            <tr><td class="kn">07</td><td class="kk">Document Management Solutions UAE</td><td style="text-align:right"><span class="tag blue">Commercial</span></td></tr>
+            <tr><td class="kn">08</td><td class="kk">Print Management Software UAE</td><td style="text-align:right"><span class="tag blue">Commercial</span></td></tr>
+            <tr><td class="kn">09</td><td class="kk">AV Solutions Dubai</td><td style="text-align:right"><span class="tag blue">Commercial</span></td></tr>
+            <tr><td class="kn">10</td><td class="kk">Digital Signage Solutions UAE</td><td style="text-align:right"><span class="tag blue">Commercial</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="c top" style="padding-top:18px;gap:10px">
+        <div class="eb">How we improve</div>
+        <div class="hw">
+          <div><span class="ib sm "><svg class="i"><use href="#i-search"/></svg></span><b>Keyword Research</b><span>Identify relevant, high-value UAE search terms.</span></div>
+          <div><span class="ib sm "><svg class="i"><use href="#i-users"/></svg></span><b>Competitor Analysis</b><span>Discover untapped keyword opportunities.</span></div>
+          <div><span class="ib sm "><svg class="i"><use href="#i-sitemap"/></svg></span><b>Keyword Mapping</b><span>Assign target keywords to relevant website pages.</span></div>
+          <div><span class="ib sm "><svg class="i"><use href="#i-trend"/></svg></span><b>Ranking Optimization</b><span>Improve existing keyword positions.</span></div>
+          <div><span class="ib sm "><svg class="i"><use href="#i-pin"/></svg></span><b>Local Targeting</b><span>Focus on Dubai, Abu Dhabi and the wider UAE.</span></div>
+          <div><span class="ib sm "><svg class="i"><use href="#i-chart"/></svg></span><b>Performance Tracking</b><span>Monitor keyword rankings and organic growth.</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="s fit band"><div class="c"><div class="goal"><span class="ib green"><svg class="i"><use href="#i-target"/></svg></span><div><div class="eb" style="margin-bottom:3px">Goal</div><div class="gt">Increase NewSmart's visibility for <em>relevant commercial searches,</em> attract potential buyers and generate more <em>qualified business enquiries.</em></div></div></div></div></div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"><b>Note:</b> These are proposed target keywords, not verified ranking or search-volume data.</div><div class="pg"><b>15</b> / 20</div></footer>
+</section>
+
+<!-- ======================================================================
+     12 · AI SEARCH VISIBILITY
+     ====================================================================== -->
+<section class="slide" id="s16" data-title="AI Search Visibility (AEO & GEO)">
+  <header class="hdr"><div><div class="eb">16 · AEO &amp; GEO</div><h2>AI search visibility.</h2></div><p>How often NewSmart appears in AI-generated answers.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:0.95fr 1fr 1fr;flex:1.1">
+      <div class="c mid" style="gap:14px">
+        <div class="eb gray" style="align-self:center">AI Visibility Score</div>
+        <div class="ring xl red"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"/><circle class="val" cx="50" cy="50" r="44" stroke-dasharray="49.8 276.5"/></svg><div class="num" style="color:var(--ink)">18<small>/ 100</small></div></div>
+        <div style="display:flex;gap:28px">
+          <div style="text-align:center"><div class="big" style="font-size:32px">7</div><div class="lbl">Brand mentions</div></div>
+          <div style="width:1px;background:var(--line)"></div>
+          <div style="text-align:center"><div class="big" style="font-size:32px">8</div><div class="lbl">Cited pages</div></div>
+        </div>
+      </div>
+      <div class="c top" style="padding-top:20px;gap:8px">
+        <div class="eb">AI platform mentions</div>
+        <div style="display:flex;flex-direction:column;margin-top:4px">
+          <div class="hb ai"><span class="n">ChatGPT</span><div class="tr"><i style="width:75%"></i></div><span class="v">3</span></div>
+          <div class="hb ai"><span class="n">Google AI Overviews</span><div class="tr"><i style="width:0%"></i></div><span class="v" style="color:var(--muted)">0</span></div>
+          <div class="hb ai"><span class="n">Google AI Mode</span><div class="tr"><i style="width:25%"></i></div><span class="v">1</span></div>
+          <div class="hb ai"><span class="n">Gemini</span><div class="tr"><i style="width:75%"></i></div><span class="v">3</span></div>
+        </div>
+      </div>
+      <div class="c" style="justify-content:center">
+        <figure class="shot"><img src="assets/ai-overview.png" alt="Semrush AI Search overview for newsmart.ae" /><figcaption>Semrush · AI Search overview</figcaption></figure>
+      </div>
+    </div>
+    <div class="s" style="grid-template-columns:1.8fr 1fr">
+      <div class="c top" style="padding-top:18px;gap:10px">
+        <div class="eb">How we improve</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px 32px;margin-top:8px">
+          <div style="display:flex;gap:12px;align-items:flex-start"><span class="ib sm"><svg class="i"><use href="#i-chat"/></svg></span><span style="font-size:16.5px;line-height:1.38;font-weight:500">Create clear, answer-focused content</span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start"><span class="ib sm"><svg class="i"><use href="#i-sitemap"/></svg></span><span style="font-size:16.5px;line-height:1.38;font-weight:500">Add relevant FAQs and structured data</span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start"><span class="ib sm"><svg class="i"><use href="#i-globe"/></svg></span><span style="font-size:16.5px;line-height:1.38;font-weight:500">Strengthen brand information across digital platforms</span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start"><span class="ib sm"><svg class="i"><use href="#i-book"/></svg></span><span style="font-size:16.5px;line-height:1.38;font-weight:500">Publish authoritative product guides and case studies</span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start"><span class="ib sm"><svg class="i"><use href="#i-eye"/></svg></span><span style="font-size:16.5px;line-height:1.38;font-weight:500">Monitor AI mentions and citations</span></div>
+        </div>
+      </div>
+      <div class="c tint" style="justify-content:center">
+        <span class="ib green"><svg class="i"><use href="#i-target"/></svg></span>
+        <div class="eb">Goal</div>
+        <div class="h3" style="font-size:18px;line-height:1.35">Increase the likelihood of NewSmart appearing in AI-generated recommendations and answers.</div>
+      </div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn"></div><div class="pg"><b>16</b> / 20</div></footer>
+</section>
+
+<!-- ======================================================================
+     13 · 90-DAY ROADMAP
+     ====================================================================== -->
+<section class="slide" id="s17" data-title="AEO & GEO Optimization Strategy">
+  <header class="hdr" style="grid-template-columns:1.75fr 1fr"><div><div class="eb">17 · AI strategy</div><h2>AEO &amp; GEO optimization strategy.</h2></div><p>Making NewSmart discoverable, trustworthy and recommendable across AI-powered search platforms.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:372px 1fr">
+      <div class="c orbit-cell dots">
+        <div class="orbit">
+          <svg viewBox="0 0 300 300" aria-hidden="true">
+            <defs><linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="0.55" stop-color="#3b82f6"/><stop offset="1" stop-color="#b49cf5"/></linearGradient></defs>
+            <circle cx="150" cy="150" r="146" class="ring3"/>
+            <circle cx="150" cy="150" r="112" class="ring2"/>
+            <circle cx="150" cy="150" r="66" class="ring1"/>
+            <g class="spokes"><line x1="150" y1="150" x2="150.0" y2="38.0"/><line x1="150" y1="150" x2="256.5" y2="115.4"/><line x1="150" y1="150" x2="215.8" y2="240.6"/><line x1="150" y1="150" x2="84.2" y2="240.6"/><line x1="150" y1="150" x2="43.5" y2="115.4"/></g>
+            <polygon points="150.0,38.0 256.5,115.4 215.8,240.6 84.2,240.6 43.5,115.4" class="penta"/>
+            <circle cx="150" cy="150" r="46" fill="url(#og)"/>
+          </svg>
+          <div class="ocore"><svg class="i"><use href="#i-spark"/></svg><b>NewSmart</b></div>
+          <div class="onode" style="left:127.0px;top:15.0px"><span class="ib"><svg class="i"><use href="#i-chat"/></svg></span><em>01</em></div>
+          <div class="onode" style="left:233.5px;top:92.4px"><span class="ib"><svg class="i"><use href="#i-spark"/></svg></span><em>02</em></div>
+          <div class="onode" style="left:192.8px;top:217.6px"><span class="ib"><svg class="i"><use href="#i-bot"/></svg></span><em>03</em></div>
+          <div class="onode" style="left:61.2px;top:217.6px"><span class="ib"><svg class="i"><use href="#i-award"/></svg></span><em>04</em></div>
+          <div class="onode" style="left:20.5px;top:92.4px"><span class="ib"><svg class="i"><use href="#i-eye"/></svg></span><em>05</em></div>
+        </div>
+        <div class="oplat"><span class="lbl">Across AI platforms</span><span class="plats"><i>ChatGPT</i><i>Gemini</i><i>Google AI Overviews</i><i>Google AI Mode</i></span></div>
+      </div>
+      <div class="c flush prows">
+      <div class="prow">
+        <div class="pr-id"><span class="pr-n gtxt">01</span><span class="ib"><svg class="i"><use href="#i-chat"/></svg></span></div>
+        <div class="pr-t"><span class="lbl acc">AEO</span><div class="h3">Answer Engine Optimization</div></div>
+        <ul class="pr-l">
+          <li>Create content that directly answers customer questions.</li>
+          <li>Add product and service-specific FAQs.</li>
+          <li>Target conversational and question-based keywords.</li>
+          <li>Structure content for easy information extraction.</li>
+        </ul>
+      </div>
+      <div class="prow">
+        <div class="pr-id"><span class="pr-n gtxt">02</span><span class="ib"><svg class="i"><use href="#i-spark"/></svg></span></div>
+        <div class="pr-t"><span class="lbl acc">GEO</span><div class="h3">Generative Engine Optimization</div></div>
+        <ul class="pr-l">
+          <li>Publish detailed product guides and comparisons.</li>
+          <li>Create industry-specific articles and case studies.</li>
+          <li>Include credible statistics, references and expert insights.</li>
+          <li>Strengthen brand authority across relevant websites.</li>
+        </ul>
+      </div>
+      <div class="prow">
+        <div class="pr-id"><span class="pr-n gtxt">03</span><span class="ib"><svg class="i"><use href="#i-bot"/></svg></span></div>
+        <div class="pr-t"><span class="lbl acc">Technical</span><div class="h3">Technical AI Optimization</div></div>
+        <ul class="pr-l">
+          <li>Implement relevant structured data (Schema).</li>
+          <li>Review AI crawler accessibility.</li>
+          <li>Improve website content structure and readability.</li>
+          <li>Ensure important product and service information is accessible.</li>
+        </ul>
+      </div>
+      <div class="prow">
+        <div class="pr-id"><span class="pr-n gtxt">04</span><span class="ib"><svg class="i"><use href="#i-award"/></svg></span></div>
+        <div class="pr-t"><span class="lbl acc">Trust</span><div class="h3">Brand Authority &amp; Trust</div></div>
+        <ul class="pr-l">
+          <li>Maintain consistent business information across platforms.</li>
+          <li>Strengthen manufacturer and industry partner mentions.</li>
+          <li>Showcase certifications, expertise and customer success stories.</li>
+          <li>Build relevant third-party citations and backlinks.</li>
+        </ul>
+      </div>
+      <div class="prow">
+        <div class="pr-id"><span class="pr-n gtxt">05</span><span class="ib"><svg class="i"><use href="#i-eye"/></svg></span></div>
+        <div class="pr-t"><span class="lbl acc">Monitoring</span><div class="h3">AI Visibility Monitoring</div></div>
+        <ul class="pr-l">
+          <li>Track brand mentions across AI platforms.</li>
+          <li>Monitor cited pages and competitor recommendations.</li>
+          <li>Test industry-specific customer queries.</li>
+          <li>Measure AI visibility improvements monthly.</li>
+        </ul>
+      </div>
+      </div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn">These are strategic objectives, not guaranteed AI placements.</div><div class="pg"><b>17</b> / 20</div></footer>
+</section>
+
+<section class="slide" id="s18" data-title="AI Search Targets & Expected Outcomes">
+  <header class="hdr" style="grid-template-columns:1.6fr 1fr"><div><div class="eb">18 · AI strategy</div><h2>AI search targets &amp; outcomes.</h2></div><p>Where we want NewSmart to be recommended, and what that delivers.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:1.25fr 1fr">
+      <div class="c top" style="padding-top:22px;gap:14px">
+        <div style="display:flex;align-items:center;gap:12px"><span class="ib green"><svg class="i"><use href="#i-search"/></svg></span><div><div class="eb">Target AI search queries</div><div class="sm" style="font-size:13.5px">Examples of searches where we want NewSmart to become a relevant recommendation</div></div></div>
+        <div class="qlist">
+          <div class="qrow"><span class="qn">01</span><span class="qt">Best printer suppliers in UAE</span><svg class="i"><use href="#i-spark"/></svg></div>
+          <div class="qrow"><span class="qn">02</span><span class="qt">Best managed print service providers in Dubai</span><svg class="i"><use href="#i-spark"/></svg></div>
+          <div class="qrow"><span class="qn">03</span><span class="qt">Recommended SHARP printer distributors in UAE</span><svg class="i"><use href="#i-spark"/></svg></div>
+          <div class="qrow"><span class="qn">04</span><span class="qt">Best interactive display solutions for businesses</span><svg class="i"><use href="#i-spark"/></svg></div>
+          <div class="qrow"><span class="qn">05</span><span class="qt">Top office automation companies in Dubai</span><svg class="i"><use href="#i-spark"/></svg></div>
+        </div>
+      </div>
+      <div class="c top tint" style="padding-top:22px;gap:14px">
+        <div style="display:flex;align-items:center;gap:12px"><span class="ib green"><svg class="i"><use href="#i-trend"/></svg></span><div class="eb">Expected outcomes</div></div>
+        <div class="tiles two">
+          <div><span class="ib sm"><svg class="i"><use href="#i-eye"/></svg></span><span class="t">Improved AI search visibility</span></div>
+          <div><span class="ib sm"><svg class="i"><use href="#i-chat"/></svg></span><span class="t">More brand mentions</span></div>
+          <div><span class="ib sm"><svg class="i"><use href="#i-link"/></svg></span><span class="t">More website citations</span></div>
+          <div><span class="ib sm"><svg class="i"><use href="#i-shield"/></svg></span><span class="t">Stronger brand credibility</span></div>
+          <div><span class="ib sm"><svg class="i"><use href="#i-mail"/></svg></span><span class="t">More qualified enquiries</span></div>
+          <div><span class="ib sm"><svg class="i"><use href="#i-trend"/></svg></span><span class="t">Competitive advantage</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="s fit band">
+      <div class="c" style="padding-top:18px;padding-bottom:18px"><div class="goal"><span class="ib green"><svg class="i"><use href="#i-target"/></svg></span><div><div class="eb" style="margin-bottom:3px">Goal</div><div class="gt">Position NewSmart as a trusted technology solutions provider that AI-powered search engines can <em>discover, understand, cite and recommend.</em></div></div></div></div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn">These are strategic objectives, not guaranteed AI placements.</div><div class="pg"><b>18</b> / 20</div></footer>
+</section>
+
+<section class="slide" id="s19" data-title="90-Day SEO Improvement Roadmap">
+  <header class="hdr"><div><div class="eb">19 · Execution plan</div><h2>90-day SEO roadmap.</h2></div><p>Three phases: foundation, visibility and growth.</p></header>
+  <div class="body">
+    <div class="s fit" style="grid-template-columns:repeat(3,1fr)">
+      <div class="c ph" style="padding-top:22px;padding-bottom:18px;gap:8px"><div class="num gtxt">01</div><div class="h3" style="font-size:22px">Month 1 — Fix the Foundation</div><div class="when">Days 1–30</div><span class="chev"><svg class="i"><use href="#i-arrow"/></svg></span></div>
+      <div class="c ph" style="padding-top:22px;padding-bottom:18px;gap:8px"><div class="num gtxt">02</div><div class="h3" style="font-size:22px">Month 2 — Improve Visibility</div><div class="when">Days 31–60</div><span class="chev"><svg class="i"><use href="#i-arrow"/></svg></span></div>
+      <div class="c ph" style="padding-top:22px;padding-bottom:18px;gap:8px"><div class="num gtxt">03</div><div class="h3" style="font-size:22px">Month 3 — Accelerate Growth</div><div class="when">Days 61–90</div></div>
+    </div>
+    <div class="s" style="grid-template-columns:repeat(3,1fr)">
+      <div class="c top" style="padding-top:20px">
+        <ul class="il lg">
+          <li><span class="ib sm"><svg class="i"><use href="#i-code"/></svg></span><span class="t">Technical SEO fixes</span></li>
+          <li><span class="ib sm"><svg class="i"><use href="#i-speed"/></svg></span><span class="t">Website performance optimization</span></li>
+          <li><span class="ib sm"><svg class="i"><use href="#i-chart"/></svg></span><span class="t">Analytics and tracking setup</span></li>
+          <li><span class="ib sm"><svg class="i"><use href="#i-search"/></svg></span><span class="t">Keyword research and competitor analysis</span></li>
+          <li><span class="ib sm"><svg class="i"><use href="#i-tag"/></svg></span><span class="t">Metadata and indexing improvements</span></li>
+        </ul>
+      </div>
+      <div class="c top" style="padding-top:20px">
+        <ul class="il lg">
+          <li><span class="ib sm"><svg class="i"><use href="#i-printer"/></svg></span><span class="t">Product and service page optimization</span></li>
+          <li><span class="ib sm"><svg class="i"><use href="#i-layers"/></svg></span><span class="t">New keyword-focused landing pages</span></li>
+          <li><span class="ib sm"><svg class="i"><use href="#i-link"/></svg></span><span class="t">Content creation and internal linking</span></li>
+          <li><span class="ib sm"><svg class="i"><use href="#i-pin"/></svg></span><span class="t">Dubai and Abu Dhabi local SEO</span></li>
+          <li><span class="ib sm"><svg class="i"><use href="#i-sitemap"/></svg></span><span class="t">Structured data implementation</span></li>
+        </ul>
+      </div>
+      <div class="c top" style="padding-top:20px">
+        <ul class="il lg">
+          <li><span class="ib sm"><svg class="i"><use href="#i-link"/></svg></span><span class="t">Relevant backlink acquisition</span></li>
+          <li><span class="ib sm"><svg class="i"><use href="#i-book"/></svg></span><span class="t">Blog and case study publishing</span></li>
+          <li><span class="ib sm"><svg class="i"><use href="#i-spark"/></svg></span><span class="t">AEO and GEO optimization</span></li>
+          <li><span class="ib sm"><svg class="i"><use href="#i-trend"/></svg></span><span class="t">Conversion optimization</span></li>
+          <li><span class="ib sm"><svg class="i"><use href="#i-chart"/></svg></span><span class="t">Performance reporting and refinement</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="s fit">
+      <div class="c" style="padding-top:14px;padding-bottom:12px;gap:2px">
+        <div class="tl"><span class="tick" style="left:0"></span><span class="tick" style="left:33.33%"></span><span class="tick" style="left:66.66%"></span><span class="tick" style="right:0"></span></div>
+        <div class="tlab"><span style="left:0;transform:none">Day 1</span><span style="left:33.33%">Day 30</span><span style="left:66.66%">Day 60</span><span style="right:0;left:auto;transform:none">Day 90</span></div>
+      </div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn">Performance and growth targets are objectives, not guaranteed results.</div><div class="pg"><b>19</b> / 20</div></footer>
+</section>
+
+<!-- ======================================================================
+     14 · EXPECTED OUTCOMES & DELIVERABLES
+     ====================================================================== -->
+<section class="slide" id="s20" data-title="Expected Outcomes & Deliverables">
+  <header class="hdr"><div><div class="eb">20 · Outcomes</div><h2>Outcomes &amp; deliverables.</h2></div><p>Building a stronger digital presence for NewSmart.</p></header>
+  <div class="body">
+    <div class="s" style="grid-template-columns:1.35fr 1fr">
+      <div class="c" style="gap:14px">
+        <div class="eb">Expected outcomes</div>
+        <div class="tiles">
+          <div><span class="ib sm"><svg class="i"><use href="#i-eye"/></svg></span><span class="t">Stronger search visibility</span></div>
+          <div><span class="ib sm"><svg class="i"><use href="#i-trend"/></svg></span><span class="t">Increased organic traffic</span></div>
+          <div><span class="ib sm"><svg class="i"><use href="#i-zap"/></svg></span><span class="t">Faster website experience</span></div>
+          <div><span class="ib sm"><svg class="i"><use href="#i-award"/></svg></span><span class="t">Improved brand authority</span></div>
+          <div><span class="ib sm"><svg class="i"><use href="#i-spark"/></svg></span><span class="t">Better AI search visibility</span></div>
+          <div><span class="ib sm"><svg class="i"><use href="#i-mail"/></svg></span><span class="t">More qualified business enquiries</span></div>
+        </div>
+      </div>
+      <div class="c top" style="padding-top:20px;gap:6px">
+        <div class="eb">Our monthly deliverables</div>
+        <ol class="fl">
+          <li>Technical SEO maintenance</li>
+          <li>On-page and content optimization</li>
+          <li>Keyword and competitor monitoring</li>
+          <li>Authority-building activities</li>
+          <li>Local SEO, AEO and GEO improvements</li>
+          <li>Monthly performance and growth reports</li>
+        </ol>
+      </div>
+    </div>
+    <div class="s fit band" style="grid-template-columns:1.9fr 1fr">
+      <div class="c" style="padding-top:20px;padding-bottom:20px;gap:6px">
+        <div class="eb">Closing statement</div>
+        <p class="quote">NewSmart has established its position in the UAE technology market. Our strategy is to build an <em>equally strong digital presence</em> that supports long-term business growth.</p>
+      </div>
+      <div class="c" style="gap:8px;background:#fff">
+        <div class="lbl">Prepared by</div>
+        <img src="assets/logo.png" alt="Unicorn" style="height:26px;width:auto;align-self:flex-start" />
+        <div class="p" style="font-size:14px">hello@theunicorn.global</div>
+      </div>
+    </div>
+  </div>
+  <footer class="ftr"><img class="logo" src="assets/logo.png" alt="Unicorn" /><div class="fn">Performance and growth targets are objectives, not guaranteed results. Competitor comparisons and actual conversion data require additional research.</div><div class="pg"><b>20</b> / 20</div></footer>
+</section>
+
+<script>
+  // Screen-only: scale slides down on narrow windows. Skipped for print and export.
+  (function () {
+    var q = new URLSearchParams(location.search);
+    if (q.has("export") || !q.has("scroll")) return;
+    function fit() {
+      var z = Math.min(1, (window.innerWidth - 24) / 1280);
+      document.querySelectorAll(".slide").forEach(function (s) { s.style.zoom = z; });
+    }
+    window.addEventListener("resize", fit); fit();
+  })();
+</script>
+<script src="present.js"></script>
+</body>
+</html>

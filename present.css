@@ -1,0 +1,113 @@
+/* Presentation-mode styling. Loaded for screen only, and only active when present.js adds html.present. */
+@media screen {
+  html.present, html.present body { height: 100%; overflow: hidden; background: #090a0c; }
+  html.present.idle, html.present.idle * { cursor: none; }
+
+  /* ---------- stage ---------- */
+  html.present #stage { position: fixed; inset: 0; overflow: hidden; background:
+      radial-gradient(900px 520px at 50% 38%, rgba(34,197,94,0.10), transparent 70%),
+      radial-gradient(1100px 700px at 85% 100%, rgba(59,130,246,0.10), transparent 70%),
+      radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1.3px) 0 0 / 22px 22px,
+      #0b0c0f; }
+  html.present #deck { --s: 1; position: absolute; left: 50%; top: 50%; width: 1280px; height: 720px; transform: translate(-50%, -50%) scale(var(--s)); transform-origin: center; border-radius: 8px; overflow: hidden; box-shadow: 0 40px 120px rgba(0,0,0,0.65), 0 0 0 1px rgba(255,255,255,0.06); background: #fff; }
+  html.present.fs #deck { border-radius: 0; box-shadow: none; }
+
+  /* ---------- slide page transitions ---------- */
+  html.present .slide { position: absolute; left: 0; top: 0; margin: 0; box-shadow: none; opacity: 0; visibility: hidden; pointer-events: none; z-index: 1;
+    transform: translateX(110px) scale(0.965); filter: blur(10px);
+    transition: opacity .6s ease, transform .85s cubic-bezier(.22,.8,.2,1), filter .6s ease, visibility 0s linear .85s; }
+  html.present .slide.is-before { transform: translateX(-110px) scale(0.965); }
+  html.present .slide.is-active { opacity: 1; visibility: visible; pointer-events: auto; z-index: 2; transform: none; filter: none;
+    transition: opacity .65s ease .12s, transform .9s cubic-bezier(.22,.8,.2,1) .06s, filter .6s ease .1s, visibility 0s; }
+
+  /* light sweep that crosses the page on every slide change */
+  html.present #wipe { position: absolute; inset: 0; z-index: 50; pointer-events: none; overflow: hidden; }
+  html.present #wipe::before { content: ""; position: absolute; top: -10%; bottom: -10%; left: -60%; width: 46%; opacity: 0;
+    background: linear-gradient(100deg, transparent, rgba(34,197,94,0.16) 35%, rgba(59,130,246,0.22) 65%, rgba(180,156,245,0.12) 85%, transparent);
+    transform: skewX(-16deg); filter: blur(14px); }
+  html.present #wipe.go::before { animation: sweep 1.05s cubic-bezier(.55,0,.25,1) both; }
+  html.present #wipe.go.back::before { animation-name: sweepBack; }
+  @keyframes sweep { 0% { left: -60%; opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { left: 115%; opacity: 0; } }
+  @keyframes sweepBack { 0% { left: 115%; opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { left: -60%; opacity: 0; } }
+
+  /* ---------- element entrances (only the active .in slide animates) ---------- */
+  html.present .slide .rv, html.present .slide .rv-fade, html.present .slide .rv-pop, html.present .slide .rv-title { opacity: 0; }
+  html.present .slide .rv { transform: translateY(22px); }
+  html.present .slide .rv.rv-left { transform: translateX(-26px); }
+  html.present .slide .rv-pop { transform: scale(0.4); }
+  html.present .slide .rv-title { transform: translateY(30px); filter: blur(12px); }
+  html.present .slide .rv-wipe { clip-path: inset(0 100% 0 0); }
+  html.present .slide:not(.in) .rv-draw { stroke-dasharray: 0 999; }
+
+  html.present .slide.in .rv, html.present .slide.in .rv-fade, html.present .slide.in .rv-pop, html.present .slide.in .rv-title { opacity: 1; }
+  html.present .slide.in .rv, html.present .slide.in .rv.rv-left { transform: none; transition: opacity .7s ease var(--d, 0s), transform .85s cubic-bezier(.2,.8,.2,1) var(--d, 0s); }
+  html.present .slide.in .rv-fade { transition: opacity .8s ease var(--d, 0s); }
+  html.present .slide.in .rv-pop { transform: none; transition: opacity .4s ease var(--d, 0s), transform .8s cubic-bezier(.34,1.56,.64,1) var(--d, 0s); }
+  html.present .slide.in .rv-title { transform: none; filter: none; transition: opacity .9s ease var(--d, 0s), transform 1s cubic-bezier(.2,.8,.2,1) var(--d, 0s), filter .9s ease var(--d, 0s); }
+  html.present .slide.in .rv-wipe { clip-path: inset(0 0 0 0); transition: clip-path 1.1s cubic-bezier(.3,.7,.2,1) var(--d, 0s); }
+  html.present .slide.in .rv-draw { transition: stroke-dasharray 1.3s cubic-bezier(.3,.7,.2,1) var(--d, 0s); }
+
+  /* split-text headline */
+  html.present .slide .stx .stw { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .12em; margin-bottom: -.12em; }
+  html.present .slide .stx .stc { display: inline-block; transform: translateY(112%); }
+  html.present .slide.in .stx .stc { transform: none; transition: transform .75s cubic-bezier(.2,.9,.2,1) calc(var(--d, 0s) + var(--i) * 22ms); }
+
+  /* header rule draws itself */
+  html.present .slide:not(.cover) .hdr::after { width: 0; transition: none; }
+  html.present .slide.in:not(.cover) .hdr::after { width: 112px; transition: width 1s cubic-bezier(.3,.7,.2,1) .5s; }
+
+  /* gentle life once the page has settled */
+  html.present .slide.in .float { animation: bob 5.5s ease-in-out 1.8s infinite; }
+  html.present .slide.in .float + .float { animation-delay: 2.8s; animation-direction: reverse; }
+  @keyframes bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -9px; } }
+  html.present .slide.in .orbit .ring2 { transform-box: fill-box; transform-origin: center; animation: spin 70s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  html.present .slide.in .ocore { animation: breathe 3.6s ease-in-out 1.6s infinite; }
+  @keyframes breathe { 0%, 100% { scale: 1; } 50% { scale: 1.07; } }
+
+  /* ---------- HUD ---------- */
+  html.present #prog { position: fixed; left: 0; top: 0; height: 3px; width: 0; z-index: 100; background: linear-gradient(100deg, #22c55e, #3b82f6 55%, #b49cf5); box-shadow: 0 0 14px rgba(34,197,94,0.75); transition: width .8s cubic-bezier(.3,.7,.2,1); }
+  html.present #hud { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 100; display: flex; align-items: center; gap: 6px; padding: 8px 10px; border-radius: 16px; color: #fff; font-family: var(--mono); background: rgba(18,19,23,0.78); border: 1px solid rgba(255,255,255,0.12); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 14px 40px rgba(0,0,0,0.5); transition: opacity .45s ease, transform .45s ease; }
+  html.present.idle:not(.overview) #hud { opacity: 0; transform: translateX(-50%) translateY(14px); pointer-events: none; }
+  html.present #hud .hb { all: unset; box-sizing: border-box; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 10px; cursor: pointer; color: rgba(255,255,255,0.8); transition: background .2s, color .2s; }
+  html.present #hud .hb:hover { background: rgba(255,255,255,0.12); color: #fff; }
+  html.present #hud .hb svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  html.present.autoplay #hAuto { color: #22c55e; background: rgba(34,197,94,0.15); }
+  html.present .hsep { width: 1px; height: 22px; margin: 0 4px; background: rgba(255,255,255,0.14); }
+  html.present .hmid { display: flex; flex-direction: column; gap: 7px; padding: 0 6px; width: 440px; }
+  html.present .hticks { display: flex; gap: 3px; }
+  html.present .tick { all: unset; flex: 1; height: 14px; display: grid; align-items: center; cursor: pointer; }
+  html.present .tick i { display: block; height: 4px; border-radius: 2px; background: rgba(255,255,255,0.18); transition: background .3s, transform .3s, height .3s; }
+  html.present .tick.done i { background: rgba(34,197,94,0.55); }
+  html.present .tick.on i { background: linear-gradient(90deg, #22c55e, #3b82f6); height: 6px; }
+  html.present .tick:hover i { background: rgba(255,255,255,0.55); }
+  html.present .hrow { display: flex; justify-content: space-between; align-items: baseline; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(255,255,255,0.65); }
+  html.present #hTitle { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 330px; color: #fff; }
+  html.present #hCount { color: rgba(255,255,255,0.55); }
+  html.present #hint { position: fixed; left: 50%; bottom: 76px; transform: translateX(-50%); z-index: 99; padding: 8px 14px; border-radius: 999px; font: 500 12px var(--mono); letter-spacing: .04em; color: rgba(255,255,255,0.82); background: rgba(18,19,23,0.72); border: 1px solid rgba(255,255,255,0.1); transition: opacity .8s ease, transform .8s ease; pointer-events: none; }
+  html.present #hint.gone, html.present.overview #hint { opacity: 0; transform: translateX(-50%) translateY(8px); }
+
+  /* ---------- overview grid ---------- */
+  html.present.overview #stage { overflow: auto; }
+  html.present.overview #deck { position: static; transform: none; width: auto; height: auto; display: flex; flex-wrap: wrap; gap: 26px; justify-content: center; padding: 56px 40px 110px; background: transparent; box-shadow: none; border-radius: 0; overflow: visible; }
+  html.present.overview .slide { position: relative; zoom: .3; opacity: 1; visibility: visible; pointer-events: auto; transform: none; filter: none; transition: none; cursor: pointer; border-radius: 14px; outline: 0 solid transparent; }
+  html.present.overview .slide:hover { outline: 14px solid rgba(255,255,255,0.35); }
+  html.present.overview .slide.is-active { outline: 16px solid #22c55e; }
+  html.present.overview #wipe { display: none; }
+  html.present.overview .slide, html.present.overview .slide * { transition: none !important; animation: none !important; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html.present .slide, html.present .slide * { transition-duration: .01s !important; transition-delay: 0s !important; animation: none !important; }
+  }
+}
+
+/* Printing from present mode: lay everything out as normal pages in their final state */
+@media print {
+  #hud, #prog, #hint, #wipe { display: none !important; }
+  html.present, html.present body { height: auto; overflow: visible; background: none; }
+  html.present #stage, html.present #deck { position: static !important; transform: none !important; width: auto !important; height: auto !important; box-shadow: none !important; overflow: visible !important; border-radius: 0 !important; }
+  html.present .slide { position: relative !important; opacity: 1 !important; visibility: visible !important; transform: none !important; filter: none !important; margin: 0 !important; }
+  html.present .rv, html.present .rv-fade, html.present .rv-pop, html.present .rv-title { opacity: 1 !important; transform: none !important; filter: none !important; }
+  html.present .rv-wipe { clip-path: none !important; }
+  html.present .stx .stc { transform: none !important; }
+}
