@@ -112,7 +112,7 @@
         j++;
       });
       [].slice.call(c.querySelectorAll(".onode, .ocore")).forEach(function (el, n) { el.__rv = false; mark(el, "rv-pop", cd + 0.25 + n * 0.12); });
-      [].slice.call(c.querySelectorAll(".bar i, .ub .tr i, .kt i, .split, .tbl .tr i")).forEach(function (el, n) { el.__rv = false; mark(el, "rv-wipe", cd + 0.45 + n * 0.05); });
+      [].slice.call(c.querySelectorAll(".bar i, .ub .tr i, .kt i, .hb .tr i, .split, .tbl .tr i")).forEach(function (el, n) { el.__rv = false; mark(el, "rv-wipe", cd + 0.45 + n * 0.05); });
       [].slice.call(c.querySelectorAll(".ring .val, .donut circle:not(.trk)")).forEach(function (el, n) { el.__rv = false; el.classList.add("rv-draw"); el.style.setProperty("--d", (cd + 0.4 + n * 0.1).toFixed(2) + "s"); });
       [].slice.call(c.querySelectorAll(".big, .huge, .kn2, .ring .num, .donut .num")).forEach(function (el) {
         for (var n = el.firstChild; n; n = n.nextSibling) {

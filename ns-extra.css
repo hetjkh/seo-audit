@@ -1,0 +1,33 @@
+/* NewSmart deliverables + pricing (loaded after deck.css). */
+.ws2 { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; min-height: 0; }
+.ws2 > .ws { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 22px 28px 20px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.ws2 > .ws:nth-child(2n) { border-right: 0; }
+.ws2 > .ws:nth-child(n+3) { border-bottom: 0; }
+.ws2 > .ws:nth-child(odd) { background: linear-gradient(180deg, transparent 35%, rgba(10,154,82,0.045)); }
+.ws2 .ws-n { position: absolute; right: 26px; top: 22px; font-family: var(--mono); font-size: 13px; letter-spacing: 0.04em; color: var(--muted); }
+.ws2 .ws-head { display: flex; align-items: center; gap: 14px; padding-right: 36px; }
+.ws2 .ws-head .ib { width: 44px; height: 44px; border-radius: 12px; flex: none; }
+.ws2 .ws-head .ib .i { width: 22px; height: 22px; }
+.ws2 .ws-head > div { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; }
+.ws2 .ws-head b { font-size: 22px; font-weight: 600; letter-spacing: -0.025em; line-height: 1.1; color: var(--ink); }
+.ws2 .ws-head .tag { font-size: 10.5px; padding: 3px 9px; }
+.ws2 .ws-lead { margin: 0; font-size: 14px; line-height: 1.4; color: var(--ink-2); min-height: 40px; }
+.ws2 .ws-pts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; margin-top: auto; }
+.ws2 .ws-pts li { position: relative; padding-left: 12px; font-size: 13px; line-height: 1.35; font-weight: 500; color: var(--ink); }
+.ws2 .ws-pts li::before { content: ""; position: absolute; left: 0; top: 7px; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+
+.emc { flex-direction: row !important; align-items: center; gap: 12px; padding-top: 14px !important; padding-bottom: 14px !important; }
+.emc .lbl { display: block; margin-bottom: 2px; }
+.emc b { display: block; font-size: 16.5px; letter-spacing: -0.02em; color: var(--ink); line-height: 1.2; }
+.emc span:not(.lbl):not(.ib) { display: block; font-size: 12.5px; color: var(--ink-2); margin-top: 2px; line-height: 1.3; }
+
+.price { display: flex; align-items: baseline; gap: 10px; }
+.price .cur { font-family: var(--mono); font-size: 16px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); align-self: flex-start; margin-top: 18px; }
+.price .per { font-size: 18px; font-weight: 600; color: var(--ink-2); }
+
+.ptotal { display: flex; align-items: center; gap: 22px; padding-top: 8px; border-top: 1px solid var(--line); margin-top: 4px; }
+
+.qchip { display: inline-flex; align-items: center; gap: 10px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff; align-self: flex-start; }
+.qchip b { font-size: 16px; letter-spacing: -0.02em; color: var(--ink); }
+.statpill { flex: 1; display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.statpill .big { letter-spacing: -0.03em; }
